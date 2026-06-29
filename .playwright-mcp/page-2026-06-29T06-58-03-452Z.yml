@@ -1,0 +1,72 @@
+- generic [ref=e2]:
+  - generic [ref=e25]:
+    - complementary [ref=e26]:
+      - generic [ref=e27]:
+        - generic [ref=e28]: S
+        - generic [ref=e29]:
+          - paragraph [ref=e30]: SRX Suite
+          - paragraph [ref=e31]: Validation workspace
+      - navigation [ref=e32]:
+        - link "▦ Dashboard" [ref=e33] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e34]: ▦
+          - text: Dashboard
+        - link "✓ Website Validator" [ref=e35] [cursor=pointer]:
+          - /url: /validator
+          - generic [ref=e36]: ✓
+          - text: Website Validator
+        - link "⇪ Excel Import" [ref=e37] [cursor=pointer]:
+          - /url: /import
+          - generic [ref=e38]: ⇪
+          - text: Excel Import
+        - link "⟲ History" [ref=e39] [cursor=pointer]:
+          - /url: /history
+          - generic [ref=e40]: ⟲
+          - text: History
+        - link "⚙ Settings" [ref=e41] [cursor=pointer]:
+          - /url: /settings
+          - generic [ref=e42]: ⚙
+          - text: Settings
+    - generic [ref=e43]:
+      - banner [ref=e44]:
+        - generic [ref=e45]:
+          - button "Toggle dark mode" [ref=e46] [cursor=pointer]: ☾
+          - generic [ref=e47]:
+            - paragraph [ref=e48]: UI Tester
+            - paragraph [ref=e49]: uitester1@srx.test
+          - button "Logout" [ref=e50] [cursor=pointer]
+      - main [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - heading "Welcome back, UI 👋" [level=1] [ref=e54]
+            - paragraph [ref=e55]: Here's an overview of your website validation activity.
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - paragraph [ref=e58]: Total websites
+              - paragraph [ref=e59]: "0"
+            - generic [ref=e60]:
+              - paragraph [ref=e61]: Today's checks
+              - paragraph [ref=e62]: "0"
+            - generic [ref=e63]:
+              - paragraph [ref=e64]: Average score
+              - paragraph [ref=e65]: 0/100
+            - generic [ref=e66]:
+              - paragraph [ref=e67]: Valid
+              - paragraph [ref=e68]: "0"
+              - paragraph [ref=e69]: 0 invalid · 0 unreachable
+          - generic [ref=e70]:
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - heading "Validate a website" [level=3] [ref=e73]
+                - paragraph [ref=e74]: Run a full SEO & tech audit.
+              - link "Open" [ref=e75] [cursor=pointer]:
+                - /url: /validator
+            - generic [ref=e76]:
+              - generic [ref=e77]:
+                - heading "Bulk import" [level=3] [ref=e78]
+                - paragraph [ref=e79]: Validate many URLs from Excel/CSV.
+              - link "Open" [ref=e80] [cursor=pointer]:
+                - /url: /import
+  - alert [ref=e82]:
+    - generic [ref=e83]: Account created!
+    - button "Dismiss" [ref=e84] [cursor=pointer]: ✕

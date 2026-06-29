@@ -1,0 +1,18 @@
+node_modules
+dist
+
+# Env — never commit real secrets; .env.example is the tracked template
+.env
+.env.local
+!.env.example
+
+# Logs
+*.log
+backend/logs/*
+!backend/logs/.gitkeep
+
+# Runtime artifacts
+backend/uploads/*
+backend/exports/*
+!backend/uploads/.gitkeep
+!backend/exports/.gitkeep

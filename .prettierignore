@@ -1,0 +1,7 @@
+node_modules
+dist
+backend/logs
+backend/uploads
+backend/exports
+package-lock.json
+*.log
